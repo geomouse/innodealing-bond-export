@@ -1,0 +1,133 @@
+{
+ "bjDate": "2026-11-30",
+ "hourBJ": 16,
+ "threshold": 2.8,
+ "visibleNames": 20,
+ "capturedNames": 20,
+ "estimatedTotal": null,
+ "missingNames": [],
+ "recoveredExtra": 0,
+ "captureComplete": null,
+ "captured": [
+  {
+   "bondName": "25胶州城投MTN001",
+   "bondCode": "102580876.IB",
+   "maxVal": 4.8,
+   "pass": true
+  },
+  {
+   "bondName": "22遵桥01",
+   "bondCode": "196198.SH",
+   "maxVal": 4.6,
+   "pass": true
+  },
+  {
+   "bondName": "24信泰01",
+   "bondCode": "255016.SH",
+   "maxVal": 4.3,
+   "pass": true
+  },
+  {
+   "bondName": "23胶州03",
+   "bondCode": "253360.SH",
+   "maxVal": 3.5,
+   "pass": true
+  },
+  {
+   "bondName": "25西安高新CP014",
+   "bondCode": "042580667.IB",
+   "maxVal": 3.3,
+   "pass": true
+  },
+  {
+   "bondName": "24西安高新MTN001",
+   "bondCode": "102480264.IB",
+   "maxVal": 3.28,
+   "pass": true
+  },
+  {
+   "bondName": "25济宁中区MTN001",
+   "bondCode": "102582228.IB",
+   "maxVal": 3.26,
+   "pass": true
+  },
+  {
+   "bondName": "25胶州城投CP002",
+   "bondCode": "042580683.IB",
+   "maxVal": 3.2,
+   "pass": true
+  },
+  {
+   "bondName": "26华远03",
+   "bondCode": "281826.SH",
+   "maxVal": 3.1,
+   "pass": true
+  },
+  {
+   "bondName": "26云建投MTN004",
+   "bondCode": "102681577.IB",
+   "maxVal": 3,
+   "pass": true
+  },
+  {
+   "bondName": "24即墨城投MTN002",
+   "bondCode": "102485611.IB",
+   "maxVal": 2.99,
+   "pass": true
+  },
+  {
+   "bondName": "25即墨旅投MTN002",
+   "bondCode": "102581805.IB",
+   "maxVal": 2.9,
+   "pass": true
+  },
+  {
+   "bondName": "25咸阳城发MTN001",
+   "bondCode": "102581034.IB",
+   "maxVal": 2.9,
+   "pass": true
+  },
+  {
+   "bondName": "24农谷实业PPN001",
+   "bondCode": "032400851.IB",
+   "maxVal": 2.9,
+   "pass": true
+  },
+  {
+   "bondName": "24咸阳城发MTN001",
+   "bondCode": "102482933.IB",
+   "maxVal": 2.85,
+   "pass": true
+  },
+  {
+   "bondName": "25哈居02",
+   "bondCode": "258468.SH",
+   "maxVal": 2.85,
+   "pass": true
+  },
+  {
+   "bondName": "25堰岷江MTN002",
+   "bondCode": "102580912.IB",
+   "maxVal": 2.8,
+   "pass": true
+  },
+  {
+   "bondName": "24长寿开投PPN002",
+   "bondCode": "032480145.IB",
+   "maxVal": 2.75,
+   "pass": false
+  },
+  {
+   "bondName": "25平顶发展PPN002",
+   "bondCode": "032501251.IB",
+   "maxVal": 2.75,
+   "pass": false
+  },
+  {
+   "bondName": "26信阳建投MTN004",
+   "bondCode": "102684263.IB",
+   "maxVal": 2.72,
+   "pass": false
+  }
+ ]
+}
