@@ -1,10 +1,13 @@
 {
- "date": "2026-12-01",
- "total": 112,
- "new_today": 0,
- "new_names": [],
- "missing_rate_count": 17,
+ "date": "2026-12-02",
+ "total": 115,
+ "new_today": 2,
+ "new_names": [
+  "26海淀国资MTN006A(科创债)",
+  "26海淀国资MTN006B(科创债)"
+ ],
+ "missing_rate_count": 19,
  "cross_failed": false,
- "forecast_sheet_count": 36,
- "forecast_summary_count": 1015
+ "forecast_sheet_count": 32,
+ "forecast_summary_count": 1046
 }
