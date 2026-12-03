@@ -1,0 +1,139 @@
+{
+ "bjDate": "2026-12-03",
+ "hourBJ": 16,
+ "threshold": 2.8,
+ "visibleNames": 21,
+ "capturedNames": 21,
+ "estimatedTotal": null,
+ "missingNames": [],
+ "recoveredExtra": 0,
+ "captureComplete": null,
+ "captured": [
+  {
+   "bondName": "25京电子城MTN001B",
+   "bondCode": "102581685.IB",
+   "maxVal": 3.8,
+   "pass": true
+  },
+  {
+   "bondName": "24西安高新MTN008",
+   "bondCode": "102481163.IB",
+   "maxVal": 3.42,
+   "pass": true
+  },
+  {
+   "bondName": "26伊犁财通MTN005",
+   "bondCode": "102684672.IB",
+   "maxVal": 3.39,
+   "pass": true
+  },
+  {
+   "bondName": "25绿城地产MTN003",
+   "bondCode": "102501340.IB",
+   "maxVal": 3.13,
+   "pass": true
+  },
+  {
+   "bondName": "26柳龙01",
+   "bondCode": "281467.SH",
+   "maxVal": 3.11,
+   "pass": true
+  },
+  {
+   "bondName": "25沂蒙01",
+   "bondCode": "280786.SH",
+   "maxVal": 2.9,
+   "pass": true
+  },
+  {
+   "bondName": "20君山01",
+   "bondCode": "152408.SH",
+   "maxVal": 2.9,
+   "pass": true
+  },
+  {
+   "bondName": "26津投12",
+   "bondCode": "246239.SH",
+   "maxVal": 2.87,
+   "pass": true
+  },
+  {
+   "bondName": "23长寿开投PPN007",
+   "bondCode": "032381240.IB",
+   "maxVal": 2.85,
+   "pass": true
+  },
+  {
+   "bondName": "25柳投01",
+   "bondCode": "258459.SH",
+   "maxVal": 2.81,
+   "pass": true
+  },
+  {
+   "bondName": "25万州06",
+   "bondCode": "259327.SH",
+   "maxVal": 2.8,
+   "pass": true
+  },
+  {
+   "bondName": "26恒逸CP002",
+   "bondCode": "042680156.IB",
+   "maxVal": 2.8,
+   "pass": true
+  },
+  {
+   "bondName": "24饶创04",
+   "bondCode": "255050.SH",
+   "maxVal": 2.78,
+   "pass": false
+  },
+  {
+   "bondName": "25万州经开MTN002",
+   "bondCode": "102582642.IB",
+   "maxVal": 2.77,
+   "pass": false
+  },
+  {
+   "bondName": "25新中泰集MTN001B(科创债)",
+   "bondCode": "102582748.IB",
+   "maxVal": 2.75,
+   "pass": false
+  },
+  {
+   "bondName": "24渝南02",
+   "bondCode": "254754.SH",
+   "maxVal": 2.75,
+   "pass": false
+  },
+  {
+   "bondName": "20夷陵债",
+   "bondCode": "152718.SH",
+   "maxVal": 2.7,
+   "pass": false
+  },
+  {
+   "bondName": "25双桥经开PPN001",
+   "bondCode": "032580387.IB",
+   "maxVal": 2.7,
+   "pass": false
+  },
+  {
+   "bondName": "25信阳03",
+   "bondCode": "259981.SH",
+   "maxVal": 2.7,
+   "pass": false
+  },
+  {
+   "bondName": "25银川通联MTN003",
+   "bondCode": "102582688.IB",
+   "maxVal": 2.67,
+   "pass": false
+  },
+  {
+   "bondName": "25潍经01",
+   "bondCode": "257651.SH",
+   "maxVal": 2.65,
+   "pass": false
+  }
+ ]
+}
