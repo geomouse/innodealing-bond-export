@@ -1,34 +1,29 @@
 {
- "bjDate": "2026-12-02",
+ "bjDate": "2026-12-03",
  "threshold": 2,
- "visibleNames": 16,
- "capturedNames": 16,
+ "visibleNames": 17,
+ "capturedNames": 17,
  "missingNames": [],
  "captured": [
   {
-   "bondName": "26海淀国资SCP004",
-   "bondCode": "012682432.IB",
-   "latest": "100.0000"
-  },
-  {
-   "bondName": "17西安高新MTN002",
-   "bondCode": "101758010.IB",
+   "bondName": "24西安高新MTN008",
+   "bondCode": "102481163.IB",
    "latest": "3.4200"
   },
   {
-   "bondName": "26武开02",
-   "bondCode": "134890.SZ",
-   "latest": "2.7200"
+   "bondName": "23长寿开投PPN007",
+   "bondCode": "032381240.IB",
+   "latest": "2.8500"
   },
   {
-   "bondName": "25长开05",
-   "bondCode": "258107.SH",
-   "latest": "2.6700"
+   "bondName": "25万州06",
+   "bondCode": "259327.SH",
+   "latest": "2.8000"
   },
   {
-   "bondName": "26长开03",
-   "bondCode": "283348.SH",
-   "latest": "2.6600"
+   "bondName": "25万州经开MTN002",
+   "bondCode": "102582642.IB",
+   "latest": "2.7700"
   },
   {
    "bondName": "25长开03",
@@ -36,54 +31,64 @@
    "latest": "2.6400"
   },
   {
-   "bondName": "24武汉开投PPN005",
-   "bondCode": "032481623.IB",
+   "bondName": "22长寿开投PPN001",
+   "bondCode": "032280802.IB",
+   "latest": "2.5900"
+  },
+  {
+   "bondName": "23青白江PPN001",
+   "bondCode": "032380085.IB",
+   "latest": "2.5100"
+  },
+  {
+   "bondName": "25达州05",
+   "bondCode": "259322.SH",
    "latest": "2.4700"
+  },
+  {
+   "bondName": "25成都经开PPN004A",
+   "bondCode": "032580606.IB",
+   "latest": "2.4200"
   },
   {
    "bondName": "26达州投资MTN001",
    "bondCode": "102681113.IB",
-   "latest": "2.4500"
-  },
-  {
-   "bondName": "25成都开投MTN001B",
-   "bondCode": "102583789.IB",
-   "latest": "2.3600"
-  },
-  {
-   "bondName": "25成都开投MTN003",
-   "bondCode": "102584125.IB",
-   "latest": "2.3600"
-  },
-  {
-   "bondName": "25达州01",
-   "bondCode": "257663.SH",
-   "latest": "2.3600"
-  },
-  {
-   "bondName": "25成都开投MTN001A",
-   "bondCode": "102583788.IB",
-   "latest": "2.3400"
+   "latest": "2.4000"
   },
   {
    "bondName": "25云能投MTN007",
    "bondCode": "102501683.IB",
-   "latest": "2.2800"
+   "latest": "2.2000"
   },
   {
-   "bondName": "24广发银行二级资本债01B",
-   "bondCode": "232480040.IB",
+   "bondName": "26恒丰银行永续债01",
+   "bondCode": "242680006.IB",
+   "latest": "2.0500"
+  },
+  {
+   "bondName": "22经开国投债",
+   "bondCode": "2280224.IB",
    "latest": "2.0300"
   },
   {
    "bondName": "25恒丰银行二级资本债01",
    "bondCode": "232580041.IB",
-   "latest": "1.9800"
+   "latest": "1.9500"
   },
   {
-   "bondName": "23中信银行二级资本债01B",
-   "bondCode": "232380090.IB",
-   "latest": "1.9500"
+   "bondName": "26浙商银行永续债01BC",
+   "bondCode": "242680031.IB",
+   "latest": "1.9250"
+  },
+  {
+   "bondName": "26江苏银行永续债01BC",
+   "bondCode": "242680042.IB",
+   "latest": "1.9100"
+  },
+  {
+   "bondName": "26中信银行永续债03BC",
+   "bondCode": "242680056.IB",
+   "latest": "1.8850"
   }
  ]
 }
