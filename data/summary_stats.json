@@ -1,10 +1,10 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "total": 115,
  "new_today": 0,
  "new_names": [],
- "missing_rate_count": 19,
+ "missing_rate_count": 17,
  "cross_failed": false,
- "forecast_sheet_count": 31,
- "forecast_summary_count": 1076
+ "forecast_sheet_count": 22,
+ "forecast_summary_count": 1094
 }
