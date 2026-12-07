@@ -1,0 +1,133 @@
+{
+ "bjDate": "2026-12-07",
+ "hourBJ": 16,
+ "threshold": 2.8,
+ "visibleNames": 20,
+ "capturedNames": 20,
+ "estimatedTotal": null,
+ "missingNames": [],
+ "recoveredExtra": 0,
+ "captureComplete": null,
+ "captured": [
+  {
+   "bondName": "26西安高新SCP002",
+   "bondCode": "012681037.IB",
+   "maxVal": 3.28,
+   "pass": true
+  },
+  {
+   "bondName": "25绿城地产MTN003",
+   "bondCode": "102501340.IB",
+   "maxVal": 3.17,
+   "pass": true
+  },
+  {
+   "bondName": "26绿城地产MTN001",
+   "bondCode": "102680351.IB",
+   "maxVal": 3.08,
+   "pass": true
+  },
+  {
+   "bondName": "25上饶创新MTN005",
+   "bondCode": "102583174.IB",
+   "maxVal": 2.8,
+   "pass": true
+  },
+  {
+   "bondName": "25安阳钢铁MTN001(科创票据)",
+   "bondCode": "102581644.IB",
+   "maxVal": 2.8,
+   "pass": true
+  },
+  {
+   "bondName": "26长寿03",
+   "bondCode": "283519.SH",
+   "maxVal": 2.75,
+   "pass": false
+  },
+  {
+   "bondName": "25津金03",
+   "bondCode": "134275.SZ",
+   "maxVal": 2.73,
+   "pass": false
+  },
+  {
+   "bondName": "晋建YK06",
+   "bondCode": "244699.SH",
+   "maxVal": 2.72,
+   "pass": false
+  },
+  {
+   "bondName": "24濮资03",
+   "bondCode": "255664.SH",
+   "maxVal": 2.69,
+   "pass": false
+  },
+  {
+   "bondName": "25潍经01",
+   "bondCode": "257651.SH",
+   "maxVal": 2.68,
+   "pass": false
+  },
+  {
+   "bondName": "24津开02",
+   "bondCode": "256558.SH",
+   "maxVal": 2.67,
+   "pass": false
+  },
+  {
+   "bondName": "24新产01",
+   "bondCode": "256563.SH",
+   "maxVal": 2.66,
+   "pass": false
+  },
+  {
+   "bondName": "26淮资01",
+   "bondCode": "281886.SH",
+   "maxVal": 2.66,
+   "pass": false
+  },
+  {
+   "bondName": "24黄发Y2",
+   "bondCode": "254863.SH",
+   "maxVal": 2.64,
+   "pass": false
+  },
+  {
+   "bondName": "26黄发01",
+   "bondCode": "281990.SH",
+   "maxVal": 2.63,
+   "pass": false
+  },
+  {
+   "bondName": "26可克达拉MTN001",
+   "bondCode": "102690155.IB",
+   "maxVal": 2.6099,
+   "pass": false
+  },
+  {
+   "bondName": "25津开01",
+   "bondCode": "258007.SH",
+   "maxVal": 2.6,
+   "pass": false
+  },
+  {
+   "bondName": "24德泰01",
+   "bondCode": "240710.SH",
+   "maxVal": 2.6,
+   "pass": false
+  },
+  {
+   "bondName": "25枣发01",
+   "bondCode": "257854.SH",
+   "maxVal": 2.6,
+   "pass": false
+  },
+  {
+   "bondName": "24怀高01",
+   "bondCode": "256424.SH",
+   "maxVal": 2.6,
+   "pass": false
+  }
+ ]
+}
