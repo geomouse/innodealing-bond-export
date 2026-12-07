@@ -1,10 +1,12 @@
 {
- "date": "2026-12-04",
- "total": 115,
- "new_today": 0,
- "new_names": [],
- "missing_rate_count": 17,
+ "date": "2026-12-07",
+ "total": 116,
+ "new_today": 1,
+ "new_names": [
+  "26聚兴01"
+ ],
+ "missing_rate_count": 18,
  "cross_failed": false,
- "forecast_sheet_count": 25,
- "forecast_summary_count": 1097
+ "forecast_sheet_count": 22,
+ "forecast_summary_count": 1115
 }
