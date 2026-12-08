@@ -1,0 +1,133 @@
+{
+ "bjDate": "2026-12-08",
+ "hourBJ": 16,
+ "threshold": 2.8,
+ "visibleNames": 20,
+ "capturedNames": 20,
+ "estimatedTotal": null,
+ "missingNames": [],
+ "recoveredExtra": 0,
+ "captureComplete": null,
+ "captured": [
+  {
+   "bondName": "26广城04",
+   "bondCode": "245340.SH",
+   "maxVal": 3.1,
+   "pass": true
+  },
+  {
+   "bondName": "25厦控Y3",
+   "bondCode": "244107.SH",
+   "maxVal": 3,
+   "pass": true
+  },
+  {
+   "bondName": "25上饶创新MTN004",
+   "bondCode": "102582386.IB",
+   "maxVal": 2.83,
+   "pass": true
+  },
+  {
+   "bondName": "25开投Y1",
+   "bondCode": "134601.SZ",
+   "maxVal": 2.74,
+   "pass": false
+  },
+  {
+   "bondName": "25安远02",
+   "bondCode": "280838.SH",
+   "maxVal": 2.71,
+   "pass": false
+  },
+  {
+   "bondName": "25津金01",
+   "bondCode": "133974.SZ",
+   "maxVal": 2.7,
+   "pass": false
+  },
+  {
+   "bondName": "25郑州市投PPN001B",
+   "bondCode": "032580386.IB",
+   "maxVal": 2.67,
+   "pass": false
+  },
+  {
+   "bondName": "24商铁02",
+   "bondCode": "255356.SH",
+   "maxVal": 2.65,
+   "pass": false
+  },
+  {
+   "bondName": "25云投MTN012",
+   "bondCode": "102584553.IB",
+   "maxVal": 2.64,
+   "pass": false
+  },
+  {
+   "bondName": "25明诚V",
+   "bondCode": "134582.SZ",
+   "maxVal": 2.64,
+   "pass": false
+  },
+  {
+   "bondName": "26云投MTN002",
+   "bondCode": "102680169.IB",
+   "maxVal": 2.62,
+   "pass": false
+  },
+  {
+   "bondName": "24郴投01",
+   "bondCode": "255877.SH",
+   "maxVal": 2.6,
+   "pass": false
+  },
+  {
+   "bondName": "25巴中发展MTN001",
+   "bondCode": "102584595.IB",
+   "maxVal": 2.6,
+   "pass": false
+  },
+  {
+   "bondName": "24黄发Y3",
+   "bondCode": "255163.SH",
+   "maxVal": 2.6,
+   "pass": false
+  },
+  {
+   "bondName": "26商丘01",
+   "bondCode": "284149.SH",
+   "maxVal": 2.6,
+   "pass": false
+  },
+  {
+   "bondName": "26洛阳城乡PPN001",
+   "bondCode": "032601560.IB",
+   "maxVal": 2.6,
+   "pass": false
+  },
+  {
+   "bondName": "25宁建投",
+   "bondCode": "280626.SH",
+   "maxVal": 2.6,
+   "pass": false
+  },
+  {
+   "bondName": "26湘建K5",
+   "bondCode": "246102.SH",
+   "maxVal": 2.57,
+   "pass": false
+  },
+  {
+   "bondName": "26邵阳城投MTN001",
+   "bondCode": "102684511.IB",
+   "maxVal": 2.57,
+   "pass": false
+  },
+  {
+   "bondName": "25淄博06",
+   "bondCode": "259529.SH",
+   "maxVal": 2.56,
+   "pass": false
+  }
+ ]
+}
