@@ -1,7 +1,7 @@
 {
  "bjDate": "2026-12-09",
- "hourBJ": 4,
- "threshold": 2.4,
+ "hourBJ": 16,
+ "threshold": 2.8,
  "visibleNames": 20,
  "capturedNames": 20,
  "estimatedTotal": null,
@@ -10,124 +10,124 @@
  "captureComplete": null,
  "captured": [
   {
-   "bondName": "25厦控Y3",
-   "bondCode": "244107.SH",
-   "maxVal": 3,
+   "bondName": "23洞头农商行二级资本债01",
+   "bondCode": "232380062.IB",
+   "maxVal": 5,
    "pass": true
   },
   {
-   "bondName": "24筑城05",
-   "bondCode": "256378.SH",
-   "maxVal": 2.85,
+   "bondName": "25筑铁01",
+   "bondCode": "280815.SH",
+   "maxVal": 3.2,
    "pass": true
   },
   {
-   "bondName": "25上饶创新MTN004",
-   "bondCode": "102582386.IB",
+   "bondName": "G常公交9",
+   "bondCode": "193807.SH",
+   "maxVal": 3.15,
+   "pass": true
+  },
+  {
+   "bondName": "26邢台路桥PPN001",
+   "bondCode": "032680187.IB",
+   "maxVal": 2.99,
+   "pass": true
+  },
+  {
+   "bondName": "25城控03",
+   "bondCode": "280382.SH",
+   "maxVal": 2.9,
+   "pass": true
+  },
+  {
+   "bondName": "22成阿02",
+   "bondCode": "184474.SH",
+   "maxVal": 2.9,
+   "pass": true
+  },
+  {
+   "bondName": "26天门01",
+   "bondCode": "281948.SH",
    "maxVal": 2.83,
    "pass": true
   },
   {
-   "bondName": "25开投Y1",
-   "bondCode": "134601.SZ",
-   "maxVal": 2.74,
+   "bondName": "25怀经01",
+   "bondCode": "259526.SH",
+   "maxVal": 2.8,
    "pass": true
+  },
+  {
+   "bondName": "25醴渌03",
+   "bondCode": "280195.SH",
+   "maxVal": 2.79,
+   "pass": false
+  },
+  {
+   "bondName": "22惠民建投MTN002",
+   "bondCode": "102281032.IB",
+   "maxVal": 2.75,
+   "pass": false
+  },
+  {
+   "bondName": "22惠民建投MTN001",
+   "bondCode": "102280803.IB",
+   "maxVal": 2.75,
+   "pass": false
   },
   {
    "bondName": "25渤投04",
    "bondCode": "259389.SH",
-   "maxVal": 2.71,
-   "pass": true
+   "maxVal": 2.72,
+   "pass": false
   },
   {
-   "bondName": "25安远02",
-   "bondCode": "280838.SH",
-   "maxVal": 2.71,
-   "pass": true
+   "bondName": "26商铁01",
+   "bondCode": "284075.SH",
+   "maxVal": 2.72,
+   "pass": false
   },
   {
-   "bondName": "26武清经开MTN001",
-   "bondCode": "102680741.IB",
+   "bondName": "G常公交8",
+   "bondCode": "193806.SH",
    "maxVal": 2.7,
-   "pass": true
+   "pass": false
   },
   {
-   "bondName": "25津金01",
-   "bondCode": "133974.SZ",
+   "bondName": "24巴旅03",
+   "bondCode": "256509.SH",
    "maxVal": 2.7,
-   "pass": true
-  },
-  {
-   "bondName": "24内投02",
-   "bondCode": "255204.SH",
-   "maxVal": 2.68,
-   "pass": true
-  },
-  {
-   "bondName": "25郑州市投PPN001B",
-   "bondCode": "032580386.IB",
-   "maxVal": 2.67,
-   "pass": true
-  },
-  {
-   "bondName": "24宁投01",
-   "bondCode": "253756.SH",
-   "maxVal": 2.65,
-   "pass": true
+   "pass": false
   },
   {
    "bondName": "24商铁02",
    "bondCode": "255356.SH",
+   "maxVal": 2.7,
+   "pass": false
+  },
+  {
+   "bondName": "25当涂02",
+   "bondCode": "259849.SH",
+   "maxVal": 2.67,
+   "pass": false
+  },
+  {
+   "bondName": "26淄博05",
+   "bondCode": "283967.SH",
+   "maxVal": 2.66,
+   "pass": false
+  },
+  {
+   "bondName": "25通泰MTN002A",
+   "bondCode": "102583951.IB",
+   "maxVal": 2.66,
+   "pass": false
+  },
+  {
+   "bondName": "25许昌城投PPN002",
+   "bondCode": "032501259.IB",
    "maxVal": 2.65,
-   "pass": true
-  },
-  {
-   "bondName": "25云投MTN012",
-   "bondCode": "102584553.IB",
-   "maxVal": 2.64,
-   "pass": true
-  },
-  {
-   "bondName": "25明诚V",
-   "bondCode": "134582.SZ",
-   "maxVal": 2.64,
-   "pass": true
-  },
-  {
-   "bondName": "24重庆建桥PPN001",
-   "bondCode": "032481597.IB",
-   "maxVal": 2.625,
-   "pass": true
-  },
-  {
-   "bondName": "26高端K1",
-   "bondCode": "525067.SZ",
-   "maxVal": 2.62,
-   "pass": true
-  },
-  {
-   "bondName": "26云投MTN002",
-   "bondCode": "102680169.IB",
-   "maxVal": 2.62,
-   "pass": true
-  },
-  {
-   "bondName": "25枣发02",
-   "bondCode": "259432.SH",
-   "maxVal": 2.61,
-   "pass": true
-  },
-  {
-   "bondName": "24郴投01",
-   "bondCode": "255877.SH",
-   "maxVal": 2.6,
-   "pass": true
-  },
-  {
-   "bondName": "25巴中发展MTN001",
-   "bondCode": "102584595.IB",
-   "maxVal": 2.6,
-   "pass": true
+   "pass": false
   }
  ]
 }
