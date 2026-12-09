@@ -1,12 +1,10 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "total": 116,
- "new_today": 1,
- "new_names": [
-  "26云能MTN007"
- ],
+ "new_today": 0,
+ "new_names": [],
  "missing_rate_count": 17,
  "cross_failed": false,
- "forecast_sheet_count": 48,
- "forecast_summary_count": 1164
+ "forecast_sheet_count": 43,
+ "forecast_summary_count": 1200
 }
