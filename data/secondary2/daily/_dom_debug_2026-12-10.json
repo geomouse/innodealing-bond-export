@@ -1,5 +1,5 @@
 {
- "agGridCount": 105,
+ "agGridCount": 115,
  "agRows": 0,
  "tabs": [
   {
@@ -49,7 +49,7 @@
     "tag": "DIV",
     "cls": "dm-table-table-container",
     "y": 627,
-    "h": 20
+    "h": 496
    }
   ]
  },
