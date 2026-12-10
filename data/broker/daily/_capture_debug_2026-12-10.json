@@ -1,0 +1,133 @@
+{
+ "bjDate": "2026-12-10",
+ "hourBJ": 16,
+ "threshold": 2.8,
+ "visibleNames": 20,
+ "capturedNames": 20,
+ "estimatedTotal": null,
+ "missingNames": [],
+ "recoveredExtra": 0,
+ "captureComplete": null,
+ "captured": [
+  {
+   "bondName": "25信达投资MTN001",
+   "bondCode": "102580872.IB",
+   "maxVal": 5.5,
+   "pass": true
+  },
+  {
+   "bondName": "26昆明土地PPN001",
+   "bondCode": "032680093.IB",
+   "maxVal": 4,
+   "pass": true
+  },
+  {
+   "bondName": "24铁建房产MTN002",
+   "bondCode": "102480790.IB",
+   "maxVal": 3.5,
+   "pass": true
+  },
+  {
+   "bondName": "26伊犁财通MTN005",
+   "bondCode": "102684672.IB",
+   "maxVal": 3.35,
+   "pass": true
+  },
+  {
+   "bondName": "25绿城地产MTN003",
+   "bondCode": "102501340.IB",
+   "maxVal": 3.19,
+   "pass": true
+  },
+  {
+   "bondName": "26邢台路桥PPN001",
+   "bondCode": "032680187.IB",
+   "maxVal": 3.05,
+   "pass": true
+  },
+  {
+   "bondName": "23科城01",
+   "bondCode": "184765.SH",
+   "maxVal": 3,
+   "pass": true
+  },
+  {
+   "bondName": "26鲁宏桥MTN002(科创债)",
+   "bondCode": "102601969.IB",
+   "maxVal": 3,
+   "pass": true
+  },
+  {
+   "bondName": "24青岛金水MTN001",
+   "bondCode": "102480939.IB",
+   "maxVal": 3,
+   "pass": true
+  },
+  {
+   "bondName": "24广越04",
+   "bondCode": "240538.SH",
+   "maxVal": 2.99,
+   "pass": true
+  },
+  {
+   "bondName": "25饶创01",
+   "bondCode": "258121.SH",
+   "maxVal": 2.9,
+   "pass": true
+  },
+  {
+   "bondName": "24渝足01",
+   "bondCode": "255357.SH",
+   "maxVal": 2.9,
+   "pass": true
+  },
+  {
+   "bondName": "24中铁01",
+   "bondCode": "240441.SH",
+   "maxVal": 2.9,
+   "pass": true
+  },
+  {
+   "bondName": "26长寿D3",
+   "bondCode": "282739.SH",
+   "maxVal": 2.84,
+   "pass": true
+  },
+  {
+   "bondName": "24鼎城01",
+   "bondCode": "255940.SH",
+   "maxVal": 2.8,
+   "pass": true
+  },
+  {
+   "bondName": "24怀高01",
+   "bondCode": "256424.SH",
+   "maxVal": 2.8,
+   "pass": true
+  },
+  {
+   "bondName": "25万州经开MTN001",
+   "bondCode": "102580858.IB",
+   "maxVal": 2.8,
+   "pass": true
+  },
+  {
+   "bondName": "24饶创04",
+   "bondCode": "255050.SH",
+   "maxVal": 2.8,
+   "pass": true
+  },
+  {
+   "bondName": "24张家01",
+   "bondCode": "134012.SZ",
+   "maxVal": 2.79,
+   "pass": false
+  },
+  {
+   "bondName": "26长寿开投PPN002",
+   "bondCode": "032680314.IB",
+   "maxVal": 2.75,
+   "pass": false
+  }
+ ]
+}
