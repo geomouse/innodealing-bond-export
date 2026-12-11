@@ -1,144 +1,132 @@
 {
  "bjDate": "2026-12-11",
- "hourBJ": 9,
- "threshold": 2.4,
- "visibleNames": 22,
- "capturedNames": 22,
+ "hourBJ": 16,
+ "threshold": 2.8,
+ "visibleNames": 20,
+ "capturedNames": 20,
  "estimatedTotal": null,
  "missingNames": [],
  "recoveredExtra": 0,
  "captureComplete": null,
  "captured": [
   {
-   "bondName": "26达州01",
-   "bondCode": "282655.SH",
-   "maxVal": 2.56,
+   "bondName": "24海亮MTN001",
+   "bondCode": "102484499.IB",
+   "maxVal": 3.61,
    "pass": true
   },
   {
-   "bondName": "26交旅05",
-   "bondCode": "284103.SH",
-   "maxVal": 2.39,
+   "bondName": "24开经01",
+   "bondCode": "253592.SH",
+   "maxVal": 3.1,
+   "pass": true
+  },
+  {
+   "bondName": "25秦皇岛银行二级资本债01",
+   "bondCode": "232580037.IB",
+   "maxVal": 3,
+   "pass": true
+  },
+  {
+   "bondName": "26潇湘01",
+   "bondCode": "282821.SH",
+   "maxVal": 2.89,
+   "pass": true
+  },
+  {
+   "bondName": "26百福01",
+   "bondCode": "282185.SH",
+   "maxVal": 2.8,
+   "pass": true
+  },
+  {
+   "bondName": "24成大01",
+   "bondCode": "240752.SH",
+   "maxVal": 2.8,
+   "pass": true
+  },
+  {
+   "bondName": "24武汉开投PPN002",
+   "bondCode": "032480206.IB",
+   "maxVal": 2.77,
    "pass": false
   },
   {
-   "bondName": "26连云港MTN003",
-   "bondCode": "102684765.IB",
-   "maxVal": 2.32,
+   "bondName": "25株高09",
+   "bondCode": "280808.SH",
+   "maxVal": 2.7,
    "pass": false
   },
   {
-   "bondName": "24自投01",
-   "bondCode": "253664.SH",
-   "maxVal": 2.28,
+   "bondName": "26景旅D2",
+   "bondCode": "282716.SH",
+   "maxVal": 2.6,
    "pass": false
   },
   {
-   "bondName": "26诚通控股MTN003B(科创债)",
-   "bondCode": "102602199.IB",
-   "maxVal": 2.25,
+   "bondName": "25鼎力投资MTN001",
+   "bondCode": "102581373.IB",
+   "maxVal": 2.6,
    "pass": false
   },
   {
-   "bondName": "24济宁城投MTN003B",
-   "bondCode": "102480717.IB",
-   "maxVal": 2.18,
+   "bondName": "25江西旅游MTN001",
+   "bondCode": "102581410.IB",
+   "maxVal": 2.6,
    "pass": false
   },
   {
-   "bondName": "25皋通G3",
-   "bondCode": "243263.SH",
-   "maxVal": 2.14,
+   "bondName": "20东乡债",
+   "bondCode": "152538.SH",
+   "maxVal": 2.6,
    "pass": false
   },
   {
-   "bondName": "26电网MTN019",
-   "bondCode": "102682214.IB",
-   "maxVal": 2.14,
+   "bondName": "26达州01",
+   "bondCode": "282655.SH",
+   "maxVal": 2.575,
    "pass": false
   },
   {
-   "bondName": "22铁道04",
-   "bondCode": "2280124.IB",
-   "maxVal": 2.13,
+   "bondName": "26郑州市投PPN001",
+   "bondCode": "032680010.IB",
+   "maxVal": 2.57,
    "pass": false
   },
   {
-   "bondName": "24中荆投资PPN002",
-   "bondCode": "032400873.IB",
-   "maxVal": 2.12,
+   "bondName": "26贾汪城投MTN002",
+   "bondCode": "102680374.IB",
+   "maxVal": 2.55,
    "pass": false
   },
   {
-   "bondName": "电投KY23",
-   "bondCode": "246490.SH",
-   "maxVal": 2.1,
+   "bondName": "26云交01",
+   "bondCode": "245498.SH",
+   "maxVal": 2.55,
    "pass": false
   },
   {
-   "bondName": "26贵州债22",
-   "bondCode": "2671149.IB",
-   "maxVal": 2.075,
+   "bondName": "26金发02",
+   "bondCode": "283808.SH",
+   "maxVal": 2.55,
    "pass": false
   },
   {
-   "bondName": "26黑龙江债08",
-   "bondCode": "2605418.IB",
-   "maxVal": 2.075,
+   "bondName": "26迈瑞D2",
+   "bondCode": "283107.SH",
+   "maxVal": 2.5,
    "pass": false
   },
   {
-   "bondName": "26贵州债21",
-   "bondCode": "2671148.IB",
-   "maxVal": 2.075,
+   "bondName": "22玉投债",
+   "bondCode": "184468.SH",
+   "maxVal": 2.5,
    "pass": false
   },
   {
-   "bondName": "26辽宁债34",
-   "bondCode": "2605710.IB",
-   "maxVal": 2.075,
-   "pass": false
-  },
-  {
-   "bondName": "26贵州债35",
-   "bondCode": "2671456.IB",
-   "maxVal": 2.075,
-   "pass": false
-  },
-  {
-   "bondName": "26吉林债25",
-   "bondCode": "2605867.IB",
-   "maxVal": 2.075,
-   "pass": false
-  },
-  {
-   "bondName": "26黑龙江债19",
-   "bondCode": "2605822.IB",
-   "maxVal": 2.075,
-   "pass": false
-  },
-  {
-   "bondName": "26黑龙江债18",
-   "bondCode": "2605821.IB",
-   "maxVal": 2.075,
-   "pass": false
-  },
-  {
-   "bondName": "25附息国债21",
-   "bondCode": "250021.IB",
-   "maxVal": 2.065,
-   "pass": false
-  },
-  {
-   "bondName": "26四川债11",
-   "bondCode": "2605070.IB",
-   "maxVal": 2.065,
-   "pass": false
-  },
-  {
-   "bondName": "26河南债80",
-   "bondCode": "199715.IB",
-   "maxVal": 2.065,
+   "bondName": "25新中泰集MTN001A(科创债)",
+   "bondCode": "102582747.IB",
+   "maxVal": 2.5,
    "pass": false
   }
  ]
