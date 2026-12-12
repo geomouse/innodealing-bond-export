@@ -1,5 +1,5 @@
 {
- "bjDate": "2026-12-11",
+ "bjDate": "2026-12-12",
  "threshold": 2,
  "visibleNames": 13,
  "capturedNames": 13,
@@ -14,6 +14,11 @@
    "bondName": "26达州01",
    "bondCode": "282655.SH",
    "latest": "2.5900"
+  },
+  {
+   "bondName": "26海国02",
+   "bondCode": "244481.SH",
+   "latest": "2.0200"
   },
   {
    "bondName": "26海淀国资MTN002B",
@@ -64,11 +69,6 @@
    "bondName": "23海国06",
    "bondCode": "115925.SH",
    "latest": "1.7900"
-  },
-  {
-   "bondName": "24恒丰银行二级资本债01",
-   "bondCode": "232480003.IB",
-   "latest": "1.7400"
   }
  ]
 }
