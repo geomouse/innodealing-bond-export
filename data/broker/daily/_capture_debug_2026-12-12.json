@@ -1,0 +1,133 @@
+{
+ "bjDate": "2026-12-12",
+ "hourBJ": 9,
+ "threshold": 2.4,
+ "visibleNames": 20,
+ "capturedNames": 20,
+ "estimatedTotal": null,
+ "missingNames": [],
+ "recoveredExtra": 0,
+ "captureComplete": null,
+ "captured": [
+  {
+   "bondName": "24海亮MTN001",
+   "bondCode": "102484499.IB",
+   "maxVal": 3.61,
+   "pass": true
+  },
+  {
+   "bondName": "24渝南01",
+   "bondCode": "253716.SH",
+   "maxVal": 3.25,
+   "pass": true
+  },
+  {
+   "bondName": "24开经01",
+   "bondCode": "253592.SH",
+   "maxVal": 3.1,
+   "pass": true
+  },
+  {
+   "bondName": "24万盛01",
+   "bondCode": "253594.SH",
+   "maxVal": 3,
+   "pass": true
+  },
+  {
+   "bondName": "25秦皇岛银行二级资本债01",
+   "bondCode": "232580037.IB",
+   "maxVal": 3,
+   "pass": true
+  },
+  {
+   "bondName": "26潇湘01",
+   "bondCode": "282821.SH",
+   "maxVal": 2.89,
+   "pass": true
+  },
+  {
+   "bondName": "26百福01",
+   "bondCode": "282185.SH",
+   "maxVal": 2.8,
+   "pass": true
+  },
+  {
+   "bondName": "24成大01",
+   "bondCode": "240752.SH",
+   "maxVal": 2.8,
+   "pass": true
+  },
+  {
+   "bondName": "24武汉开投PPN002",
+   "bondCode": "032480206.IB",
+   "maxVal": 2.77,
+   "pass": true
+  },
+  {
+   "bondName": "25株高09",
+   "bondCode": "280808.SH",
+   "maxVal": 2.7,
+   "pass": true
+  },
+  {
+   "bondName": "26上饶银行永续债01",
+   "bondCode": "242680058.IB",
+   "maxVal": 2.61,
+   "pass": true
+  },
+  {
+   "bondName": "24泸州产业PPN001",
+   "bondCode": "032400602.IB",
+   "maxVal": 2.6,
+   "pass": true
+  },
+  {
+   "bondName": "24怀化高新MTN001",
+   "bondCode": "102482813.IB",
+   "maxVal": 2.6,
+   "pass": true
+  },
+  {
+   "bondName": "25江西旅游MTN001",
+   "bondCode": "102581410.IB",
+   "maxVal": 2.6,
+   "pass": true
+  },
+  {
+   "bondName": "26景旅D2",
+   "bondCode": "282716.SH",
+   "maxVal": 2.6,
+   "pass": true
+  },
+  {
+   "bondName": "25鼎力投资MTN001",
+   "bondCode": "102581373.IB",
+   "maxVal": 2.6,
+   "pass": true
+  },
+  {
+   "bondName": "20东乡债",
+   "bondCode": "152538.SH",
+   "maxVal": 2.6,
+   "pass": true
+  },
+  {
+   "bondName": "26达州01",
+   "bondCode": "282655.SH",
+   "maxVal": 2.575,
+   "pass": true
+  },
+  {
+   "bondName": "26郑州市投PPN001",
+   "bondCode": "032680010.IB",
+   "maxVal": 2.57,
+   "pass": true
+  },
+  {
+   "bondName": "26贾汪城投MTN002",
+   "bondCode": "102680374.IB",
+   "maxVal": 2.55,
+   "pass": true
+  }
+ ]
+}
