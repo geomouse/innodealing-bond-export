@@ -1,0 +1,133 @@
+{
+ "bjDate": "2026-12-14",
+ "hourBJ": 16,
+ "threshold": 2.8,
+ "visibleNames": 20,
+ "capturedNames": 20,
+ "estimatedTotal": null,
+ "missingNames": [],
+ "recoveredExtra": 0,
+ "captureComplete": null,
+ "captured": [
+  {
+   "bondName": "24首开MTN001",
+   "bondCode": "102480110.IB",
+   "maxVal": 8,
+   "pass": true
+  },
+  {
+   "bondName": "24新中泰集MTN001B",
+   "bondCode": "102480680.IB",
+   "maxVal": 4,
+   "pass": true
+  },
+  {
+   "bondName": "24长开G1",
+   "bondCode": "241599.SH",
+   "maxVal": 3.25,
+   "pass": true
+  },
+  {
+   "bondName": "24长寿开投MTN004",
+   "bondCode": "102401089.IB",
+   "maxVal": 3.25,
+   "pass": true
+  },
+  {
+   "bondName": "24云南交投MTN003",
+   "bondCode": "102483350.IB",
+   "maxVal": 3.06,
+   "pass": true
+  },
+  {
+   "bondName": "24洞庭01",
+   "bondCode": "254536.SH",
+   "maxVal": 3,
+   "pass": true
+  },
+  {
+   "bondName": "24武汉开投PPN002",
+   "bondCode": "032480206.IB",
+   "maxVal": 2.82,
+   "pass": true
+  },
+  {
+   "bondName": "26景旅D2",
+   "bondCode": "282716.SH",
+   "maxVal": 2.81,
+   "pass": true
+  },
+  {
+   "bondName": "25株洲高科MTN004",
+   "bondCode": "102583610.IB",
+   "maxVal": 2.8,
+   "pass": true
+  },
+  {
+   "bondName": "25瑞投03",
+   "bondCode": "280844.SH",
+   "maxVal": 2.8,
+   "pass": true
+  },
+  {
+   "bondName": "26迈瑞D2",
+   "bondCode": "283107.SH",
+   "maxVal": 2.77,
+   "pass": false
+  },
+  {
+   "bondName": "24长春公交MTN003",
+   "bondCode": "102485175.IB",
+   "maxVal": 2.75,
+   "pass": false
+  },
+  {
+   "bondName": "24万州经开MTN003",
+   "bondCode": "102400635.IB",
+   "maxVal": 2.715,
+   "pass": false
+  },
+  {
+   "bondName": "26漯投03",
+   "bondCode": "283054.SH",
+   "maxVal": 2.7,
+   "pass": false
+  },
+  {
+   "bondName": "24筑城03",
+   "bondCode": "241460.SH",
+   "maxVal": 2.65,
+   "pass": false
+  },
+  {
+   "bondName": "25盛优01",
+   "bondCode": "266018.SH",
+   "maxVal": 2.6,
+   "pass": false
+  },
+  {
+   "bondName": "24济源投资MTN001",
+   "bondCode": "102481292.IB",
+   "maxVal": 2.6,
+   "pass": false
+  },
+  {
+   "bondName": "26兴化东南PPN001",
+   "bondCode": "032601600.IB",
+   "maxVal": 2.6,
+   "pass": false
+  },
+  {
+   "bondName": "26晋能煤业MTN012",
+   "bondCode": "102682793.IB",
+   "maxVal": 2.6,
+   "pass": false
+  },
+  {
+   "bondName": "24湘交02",
+   "bondCode": "255925.SH",
+   "maxVal": 2.6,
+   "pass": false
+  }
+ ]
+}
