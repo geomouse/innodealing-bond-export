@@ -1,74 +1,74 @@
 {
- "bjDate": "2026-12-12",
+ "bjDate": "2026-12-14",
  "threshold": 2,
  "visibleNames": 13,
  "capturedNames": 13,
  "missingNames": [],
  "captured": [
   {
+   "bondName": "24长寿开投MTN004",
+   "bondCode": "102401089.IB",
+   "latest": "3.2500"
+  },
+  {
+   "bondName": "24长开G1",
+   "bondCode": "241599.SH",
+   "latest": "3.2500"
+  },
+  {
    "bondName": "24武汉开投PPN002",
    "bondCode": "032480206.IB",
-   "latest": "2.7700"
+   "latest": "2.8200"
   },
   {
-   "bondName": "26达州01",
-   "bondCode": "282655.SH",
-   "latest": "2.5900"
+   "bondName": "24万州经开MTN003",
+   "bondCode": "102400635.IB",
+   "latest": "2.7500"
   },
   {
-   "bondName": "26海国02",
-   "bondCode": "244481.SH",
-   "latest": "2.0200"
-  },
-  {
-   "bondName": "26海淀国资MTN002B",
-   "bondCode": "102681157.IB",
-   "latest": "2.0100"
+   "bondName": "25钢联K2",
+   "bondCode": "259724.SH",
+   "latest": "2.3000"
   },
   {
    "bondName": "25海国01",
    "bondCode": "242405.SH",
+   "latest": "1.9500"
+  },
+  {
+   "bondName": "24广发银行二级资本债01B",
+   "bondCode": "232480040.IB",
+   "latest": "1.9500"
+  },
+  {
+   "bondName": "25恒丰银行二级资本债01",
+   "bondCode": "232580041.IB",
+   "latest": "1.9400"
+  },
+  {
+   "bondName": "26海淀国资MTN006A(科创债)",
+   "bondCode": "102690116.IB",
    "latest": "1.9300"
   },
   {
    "bondName": "26浙商银行永续债01BC",
    "bondCode": "242680031.IB",
-   "latest": "1.9050"
+   "latest": "1.9200"
   },
   {
    "bondName": "26江苏银行永续债01BC",
    "bondCode": "242680042.IB",
-   "latest": "1.8800"
+   "latest": "1.8600"
   },
   {
    "bondName": "26中信银行永续债03BC",
    "bondCode": "242680056.IB",
-   "latest": "1.8475"
+   "latest": "1.8450"
   },
   {
    "bondName": "26中信银行永续债02BC",
    "bondCode": "242680015.IB",
-   "latest": "1.8425"
-  },
-  {
-   "bondName": "26中信银行永续债01BC",
-   "bondCode": "242680001.IB",
-   "latest": "1.8325"
-  },
-  {
-   "bondName": "25广发银行二级资本债01BC",
-   "bondCode": "232580056.IB",
-   "latest": "1.8050"
-  },
-  {
-   "bondName": "25海淀国资MTN001",
-   "bondCode": "102583591.IB",
-   "latest": "1.8000"
-  },
-  {
-   "bondName": "23海国06",
-   "bondCode": "115925.SH",
-   "latest": "1.7900"
+   "latest": "1.8350"
   }
  ]
 }
