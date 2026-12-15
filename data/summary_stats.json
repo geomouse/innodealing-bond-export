@@ -1,14 +1,14 @@
 {
- "date": "2026-12-15",
- "total": 121,
+ "date": "2026-12-16",
+ "total": 124,
  "new_today": 3,
  "new_names": [
-  "26江苏银行07",
-  "26江苏银行08",
-  "26齐商银行绿色债01"
+  "26赣州银行债02",
+  "26青资02",
+  "26青资03"
  ],
- "missing_rate_count": 19,
+ "missing_rate_count": 21,
  "cross_failed": false,
- "forecast_sheet_count": 25,
- "forecast_summary_count": 1292
+ "forecast_sheet_count": 26,
+ "forecast_summary_count": 1312
 }
