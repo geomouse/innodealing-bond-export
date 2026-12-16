@@ -1,5 +1,5 @@
 {
- "bjDate": "2026-12-16",
+ "bjDate": "2026-12-17",
  "threshold": 2,
  "visibleNames": 17,
  "capturedNames": 17,
@@ -16,6 +16,11 @@
    "latest": "100.0000"
   },
   {
+   "bondName": "22华发MTN003",
+   "bondCode": "102280400.IB",
+   "latest": "95.0000"
+  },
+  {
    "bondName": "24云能投MTN018",
    "bondCode": "102483483.IB",
    "latest": "3.8000"
@@ -24,6 +29,11 @@
    "bondName": "25万州经开MTN003",
    "bondCode": "102501599.IB",
    "latest": "2.8800"
+  },
+  {
+   "bondName": "24云能投MTN013",
+   "bondCode": "102482216.IB",
+   "latest": "2.3000"
   },
   {
    "bondName": "26恒丰银行永续债01",
@@ -79,16 +89,6 @@
    "bondName": "25江苏银行永续债02BC",
    "bondCode": "242580018.IB",
    "latest": "1.7350"
-  },
-  {
-   "bondName": "26重庆三峡银行债01",
-   "bondCode": "212680061.IB",
-   "latest": "1.7200"
-  },
-  {
-   "bondName": "26重庆三峡银行三农债01",
-   "bondCode": "212680023.IB",
-   "latest": "1.7200"
   }
  ]
 }
