@@ -1,14 +1,14 @@
 {
  "date": "2026-12-16",
- "total": 124,
+ "total": 125,
  "new_today": 3,
  "new_names": [
   "26赣州银行债02",
   "26青资02",
   "26青资03"
  ],
- "missing_rate_count": 21,
+ "missing_rate_count": 19,
  "cross_failed": false,
- "forecast_sheet_count": 25,
- "forecast_summary_count": 1311
+ "forecast_sheet_count": 27,
+ "forecast_summary_count": 1313
 }
