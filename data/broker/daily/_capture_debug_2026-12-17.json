@@ -1,0 +1,133 @@
+{
+ "bjDate": "2026-12-17",
+ "hourBJ": 3,
+ "threshold": 2.4,
+ "visibleNames": 20,
+ "capturedNames": 20,
+ "estimatedTotal": null,
+ "missingNames": [],
+ "recoveredExtra": 0,
+ "captureComplete": null,
+ "captured": [
+  {
+   "bondName": "22华发MTN003",
+   "bondCode": "102280400.IB",
+   "maxVal": 28.004,
+   "pass": true
+  },
+  {
+   "bondName": "24云能投MTN018",
+   "bondCode": "102483483.IB",
+   "maxVal": 3.8,
+   "pass": true
+  },
+  {
+   "bondName": "26云建投MTN007",
+   "bondCode": "102682809.IB",
+   "maxVal": 3.5,
+   "pass": true
+  },
+  {
+   "bondName": "23广越04",
+   "bondCode": "115282.SH",
+   "maxVal": 3.5,
+   "pass": true
+  },
+  {
+   "bondName": "26广越08",
+   "bondCode": "245458.SH",
+   "maxVal": 3.5,
+   "pass": true
+  },
+  {
+   "bondName": "26浦里02",
+   "bondCode": "284797.SH",
+   "maxVal": 3.45,
+   "pass": true
+  },
+  {
+   "bondName": "25广越03",
+   "bondCode": "242389.SH",
+   "maxVal": 3.25,
+   "pass": true
+  },
+  {
+   "bondName": "24临桂城投MTN002",
+   "bondCode": "102484032.IB",
+   "maxVal": 3.24,
+   "pass": true
+  },
+  {
+   "bondName": "24成大01",
+   "bondCode": "240752.SH",
+   "maxVal": 3,
+   "pass": true
+  },
+  {
+   "bondName": "25吉林银行二级资本债01",
+   "bondCode": "232580004.IB",
+   "maxVal": 2.96,
+   "pass": true
+  },
+  {
+   "bondName": "25曹妃国控MTN004B",
+   "bondCode": "102582785.IB",
+   "maxVal": 2.9,
+   "pass": true
+  },
+  {
+   "bondName": "25株洲高科PPN001",
+   "bondCode": "032580723.IB",
+   "maxVal": 2.9,
+   "pass": true
+  },
+  {
+   "bondName": "25株洲高科MTN004",
+   "bondCode": "102583610.IB",
+   "maxVal": 2.9,
+   "pass": true
+  },
+  {
+   "bondName": "24大同01",
+   "bondCode": "255992.SH",
+   "maxVal": 2.9,
+   "pass": true
+  },
+  {
+   "bondName": "25万州经开MTN003",
+   "bondCode": "102501599.IB",
+   "maxVal": 2.88,
+   "pass": true
+  },
+  {
+   "bondName": "23华夏银行06",
+   "bondCode": "2328026.IB",
+   "maxVal": 2.875,
+   "pass": true
+  },
+  {
+   "bondName": "26兴南01",
+   "bondCode": "282391.SH",
+   "maxVal": 2.85,
+   "pass": true
+  },
+  {
+   "bondName": "25宁博01",
+   "bondCode": "280634.SH",
+   "maxVal": 2.85,
+   "pass": true
+  },
+  {
+   "bondName": "24怀化高新MTN001",
+   "bondCode": "102482813.IB",
+   "maxVal": 2.8,
+   "pass": true
+  },
+  {
+   "bondName": "26津南城投SCP006",
+   "bondCode": "012600530.IB",
+   "maxVal": 2.74,
+   "pass": true
+  }
+ ]
+}
