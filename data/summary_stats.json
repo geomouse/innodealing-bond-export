@@ -1,12 +1,10 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "total": 128,
- "new_today": 1,
- "new_names": [
-  "26武开04"
- ],
+ "new_today": 0,
+ "new_names": [],
  "missing_rate_count": 22,
  "cross_failed": false,
- "forecast_sheet_count": 12,
- "forecast_summary_count": 1321
+ "forecast_sheet_count": 21,
+ "forecast_summary_count": 1346
 }
