@@ -1,94 +1,94 @@
 {
- "bjDate": "2026-12-17",
+ "bjDate": "2026-12-18",
  "threshold": 2,
  "visibleNames": 17,
  "capturedNames": 17,
  "missingNames": [],
  "captured": [
   {
-   "bondName": "26万州经开MTN002",
-   "bondCode": "102601918.IB",
-   "latest": "2.5000"
+   "bondName": "25万州07",
+   "bondCode": "259699.SH",
+   "latest": "3.5000"
+  },
+  {
+   "bondName": "24长寿开投MTN001",
+   "bondCode": "102400730.IB",
+   "latest": "3.0500"
   },
   {
    "bondName": "26恒丰银行永续债01",
    "bondCode": "242680006.IB",
-   "latest": "2.1200"
+   "latest": "2.2200"
   },
   {
    "bondName": "25恒丰银行二级资本债01",
    "bondCode": "232580041.IB",
-   "latest": "2.0800"
+   "latest": "2.1700"
   },
   {
-   "bondName": "24眉天01",
-   "bondCode": "254434.SH",
-   "latest": "1.9500"
+   "bondName": "26海淀国资MTN006A(科创债)",
+   "bondCode": "102690116.IB",
+   "latest": "2.0000"
   },
   {
-   "bondName": "26浙商银行永续债01BC",
-   "bondCode": "242680031.IB",
-   "latest": "1.9500"
-  },
-  {
-   "bondName": "26海淀国资MTN002A",
-   "bondCode": "102681156.IB",
-   "latest": "1.9000"
-  },
-  {
-   "bondName": "26中信银行永续债03BC",
-   "bondCode": "242680056.IB",
-   "latest": "1.8600"
-  },
-  {
-   "bondName": "26中信银行永续债01BC",
-   "bondCode": "242680001.IB",
-   "latest": "1.8500"
+   "bondName": "24恒丰银行二级资本债02",
+   "bondCode": "232400025.IB",
+   "latest": "1.9900"
   },
   {
    "bondName": "24恒丰银行二级资本债01",
    "bondCode": "232480003.IB",
-   "latest": "1.8400"
+   "latest": "1.9800"
+  },
+  {
+   "bondName": "26江苏银行永续债01BC",
+   "bondCode": "242680042.IB",
+   "latest": "1.9600"
+  },
+  {
+   "bondName": "26中信银行永续债03BC",
+   "bondCode": "242680056.IB",
+   "latest": "1.9350"
   },
   {
    "bondName": "26中信银行永续债02BC",
    "bondCode": "242680015.IB",
-   "latest": "1.8400"
+   "latest": "1.9100"
+  },
+  {
+   "bondName": "26中信银行永续债01BC",
+   "bondCode": "242680001.IB",
+   "latest": "1.9050"
+  },
+  {
+   "bondName": "24能投02",
+   "bondCode": "240834.SH",
+   "latest": "1.8700"
   },
   {
    "bondName": "25广发银行二级资本债01BC",
    "bondCode": "232580056.IB",
-   "latest": "1.8100"
-  },
-  {
-   "bondName": "25江苏银行永续债02BC",
-   "bondCode": "242580018.IB",
-   "latest": "1.7800"
+   "latest": "1.8700"
   },
   {
    "bondName": "25江苏银行永续债01BC",
    "bondCode": "242580004.IB",
-   "latest": "1.7700"
+   "latest": "1.8200"
   },
   {
-   "bondName": "26赣州银行绿色债01",
-   "bondCode": "2620018.IB",
-   "latest": "1.7500"
-  },
-  {
-   "bondName": "24广发银行永续债02",
-   "bondCode": "242400033.IB",
-   "latest": "1.7325"
-  },
-  {
-   "bondName": "26重庆三峡银行债01",
-   "bondCode": "212680061.IB",
-   "latest": "1.7200"
+   "bondName": "25中信银行二级资本债01BC",
+   "bondCode": "232580009.IB",
+   "latest": "1.7600"
   },
   {
    "bondName": "24江苏银行永续债02",
    "bondCode": "242400019.IB",
-   "latest": "1.7100"
+   "latest": "1.7500"
+  },
+  {
+   "bondName": "24广发银行二级资本债01A",
+   "bondCode": "232480039.IB",
+   "latest": "1.7200"
   }
  ]
 }
