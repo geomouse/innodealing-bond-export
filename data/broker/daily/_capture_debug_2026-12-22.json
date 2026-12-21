@@ -1,0 +1,133 @@
+{
+ "bjDate": "2026-12-22",
+ "hourBJ": 2,
+ "threshold": 2.4,
+ "visibleNames": 20,
+ "capturedNames": 20,
+ "estimatedTotal": null,
+ "missingNames": [],
+ "recoveredExtra": 0,
+ "captureComplete": null,
+ "captured": [
+  {
+   "bondName": "24巴中发展MTN002",
+   "bondCode": "102481880.IB",
+   "maxVal": 4.1,
+   "pass": true
+  },
+  {
+   "bondName": "24银都01",
+   "bondCode": "254259.SH",
+   "maxVal": 4,
+   "pass": true
+  },
+  {
+   "bondName": "24潼南02",
+   "bondCode": "254735.SH",
+   "maxVal": 3.65,
+   "pass": true
+  },
+  {
+   "bondName": "26青国投MTN001",
+   "bondCode": "102684146.IB",
+   "maxVal": 3.5,
+   "pass": true
+  },
+  {
+   "bondName": "24牟发01",
+   "bondCode": "253601.SH",
+   "maxVal": 3.5,
+   "pass": true
+  },
+  {
+   "bondName": "24兴阳01",
+   "bondCode": "253683.SH",
+   "maxVal": 3.5,
+   "pass": true
+  },
+  {
+   "bondName": "24云建投MTN012",
+   "bondCode": "102482363.IB",
+   "maxVal": 3.5,
+   "pass": true
+  },
+  {
+   "bondName": "23长开09",
+   "bondCode": "253481.SH",
+   "maxVal": 3.5,
+   "pass": true
+  },
+  {
+   "bondName": "24德兴01",
+   "bondCode": "254632.SH",
+   "maxVal": 3.4,
+   "pass": true
+  },
+  {
+   "bondName": "24云投MTN023",
+   "bondCode": "102485571.IB",
+   "maxVal": 3.4,
+   "pass": true
+  },
+  {
+   "bondName": "25共享工业MTN002A",
+   "bondCode": "102501595.IB",
+   "maxVal": 3.2,
+   "pass": true
+  },
+  {
+   "bondName": "24渭控01",
+   "bondCode": "254276.SH",
+   "maxVal": 3.2,
+   "pass": true
+  },
+  {
+   "bondName": "25漯河01",
+   "bondCode": "257700.SH",
+   "maxVal": 3.13,
+   "pass": true
+  },
+  {
+   "bondName": "24凉山发展MTN001",
+   "bondCode": "102484888.IB",
+   "maxVal": 3.1,
+   "pass": true
+  },
+  {
+   "bondName": "24近湖01",
+   "bondCode": "256101.SH",
+   "maxVal": 3.05,
+   "pass": true
+  },
+  {
+   "bondName": "24光明房产MTN002",
+   "bondCode": "102480779.IB",
+   "maxVal": 3,
+   "pass": true
+  },
+  {
+   "bondName": "25港投05",
+   "bondCode": "258300.SH",
+   "maxVal": 3,
+   "pass": true
+  },
+  {
+   "bondName": "24中荆PPN001",
+   "bondCode": "032400679.IB",
+   "maxVal": 3,
+   "pass": true
+  },
+  {
+   "bondName": "24武清国资MTN001",
+   "bondCode": "102481069.IB",
+   "maxVal": 3,
+   "pass": true
+  },
+  {
+   "bondName": "24万州经开MTN005",
+   "bondCode": "102400741.IB",
+   "maxVal": 3,
+   "pass": true
+  }
+ ]
+}
