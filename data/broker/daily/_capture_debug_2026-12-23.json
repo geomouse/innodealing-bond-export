@@ -1,0 +1,133 @@
+{
+ "bjDate": "2026-12-23",
+ "hourBJ": 0,
+ "threshold": 2.4,
+ "visibleNames": 20,
+ "capturedNames": 20,
+ "estimatedTotal": null,
+ "missingNames": [],
+ "recoveredExtra": 0,
+ "captureComplete": null,
+ "captured": [
+  {
+   "bondName": "24黔江01",
+   "bondCode": "253473.SH",
+   "maxVal": 5,
+   "pass": true
+  },
+  {
+   "bondName": "24豫宁01",
+   "bondCode": "253651.SH",
+   "maxVal": 5,
+   "pass": true
+  },
+  {
+   "bondName": "26建工三建SCP001",
+   "bondCode": "012681190.IB",
+   "maxVal": 5,
+   "pass": true
+  },
+  {
+   "bondName": "24青资01",
+   "bondCode": "253818.SH",
+   "maxVal": 4.5,
+   "pass": true
+  },
+  {
+   "bondName": "20鄂联投MTN002",
+   "bondCode": "102000445.IB",
+   "maxVal": 3.7,
+   "pass": true
+  },
+  {
+   "bondName": "24万盛02",
+   "bondCode": "253711.SH",
+   "maxVal": 3.7,
+   "pass": true
+  },
+  {
+   "bondName": "22惠民建投MTN001",
+   "bondCode": "102280803.IB",
+   "maxVal": 3.6,
+   "pass": true
+  },
+  {
+   "bondName": "25漯河02",
+   "bondCode": "258834.SH",
+   "maxVal": 3.55,
+   "pass": true
+  },
+  {
+   "bondName": "24德兴01",
+   "bondCode": "254632.SH",
+   "maxVal": 3.5,
+   "pass": true
+  },
+  {
+   "bondName": "26株洲高科PPN002",
+   "bondCode": "032601657.IB",
+   "maxVal": 3.5,
+   "pass": true
+  },
+  {
+   "bondName": "26自贡城投MTN001",
+   "bondCode": "102683901.IB",
+   "maxVal": 3.4,
+   "pass": true
+  },
+  {
+   "bondName": "24长寿开投MTN003A",
+   "bondCode": "102400926.IB",
+   "maxVal": 3.35,
+   "pass": true
+  },
+  {
+   "bondName": "23大足发展MTN002",
+   "bondCode": "102381440.IB",
+   "maxVal": 3.29,
+   "pass": true
+  },
+  {
+   "bondName": "25长寿投资MTN003",
+   "bondCode": "102501484.IB",
+   "maxVal": 3.2,
+   "pass": true
+  },
+  {
+   "bondName": "26日照K1",
+   "bondCode": "281259.SH",
+   "maxVal": 3.1,
+   "pass": true
+  },
+  {
+   "bondName": "25青租01",
+   "bondCode": "242357.SH",
+   "maxVal": 3.1,
+   "pass": true
+  },
+  {
+   "bondName": "24近湖01",
+   "bondCode": "256101.SH",
+   "maxVal": 3.04,
+   "pass": true
+  },
+  {
+   "bondName": "20桂发01",
+   "bondCode": "152509.SH",
+   "maxVal": 3,
+   "pass": true
+  },
+  {
+   "bondName": "24水发集团MTN009",
+   "bondCode": "102484099.IB",
+   "maxVal": 2.95,
+   "pass": true
+  },
+  {
+   "bondName": "20景陶专项债",
+   "bondCode": "2080083.IB",
+   "maxVal": 2.95,
+   "pass": true
+  }
+ ]
+}
