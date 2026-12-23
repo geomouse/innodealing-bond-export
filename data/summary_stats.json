@@ -1,13 +1,12 @@
 {
- "date": "2026-12-22",
- "total": 131,
- "new_today": 2,
+ "date": "2026-12-23",
+ "total": 132,
+ "new_today": 1,
  "new_names": [
-  "26重庆三峡银行债03A",
-  "26重庆三峡银行债03B"
+  "26长开08"
  ],
- "missing_rate_count": 25,
+ "missing_rate_count": 24,
  "cross_failed": false,
- "forecast_sheet_count": 22,
- "forecast_summary_count": 1382
+ "forecast_sheet_count": 19,
+ "forecast_summary_count": 1398
 }
