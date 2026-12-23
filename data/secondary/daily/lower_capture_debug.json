@@ -1,8 +1,8 @@
 {
- "bjDate": "2026-12-23",
+ "bjDate": "2026-12-24",
  "threshold": 2,
- "visibleNames": 16,
- "capturedNames": 16,
+ "visibleNames": 17,
+ "capturedNames": 17,
  "missingNames": [],
  "captured": [
   {
@@ -78,12 +78,17 @@
   {
    "bondName": "25广发银行二级资本债01BC",
    "bondCode": "232580056.IB",
-   "latest": "1.8175"
+   "latest": "1.8150"
   },
   {
    "bondName": "25江苏银行永续债02BC",
    "bondCode": "242580018.IB",
    "latest": "1.8050"
+  },
+  {
+   "bondName": "25江苏银行永续债01BC",
+   "bondCode": "242580004.IB",
+   "latest": "1.7950"
   }
  ]
 }
