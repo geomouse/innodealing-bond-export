@@ -1,12 +1,10 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "total": 132,
- "new_today": 1,
- "new_names": [
-  "26长开08"
- ],
- "missing_rate_count": 24,
+ "new_today": 0,
+ "new_names": [],
+ "missing_rate_count": 23,
  "cross_failed": false,
- "forecast_sheet_count": 20,
- "forecast_summary_count": 1399
+ "forecast_sheet_count": 25,
+ "forecast_summary_count": 1423
 }
