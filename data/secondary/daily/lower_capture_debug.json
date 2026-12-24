@@ -1,19 +1,24 @@
 {
  "bjDate": "2026-12-24",
  "threshold": 2,
- "visibleNames": 17,
- "capturedNames": 17,
+ "visibleNames": 16,
+ "capturedNames": 16,
  "missingNames": [],
  "captured": [
   {
-   "bondName": "25万州07",
-   "bondCode": "259699.SH",
+   "bondName": "26青国投MTN001",
+   "bondCode": "102684146.IB",
    "latest": "3.7000"
   },
   {
-   "bondName": "26万州经开MTN001",
-   "bondCode": "102601843.IB",
-   "latest": "2.3800"
+   "bondName": "25武汉开投PPN003",
+   "bondCode": "032580741.IB",
+   "latest": "3.6800"
+  },
+  {
+   "bondName": "24云能投MTN013",
+   "bondCode": "102482216.IB",
+   "latest": "2.2200"
   },
   {
    "bondName": "26恒丰银行永续债01",
@@ -26,14 +31,9 @@
    "latest": "2.1500"
   },
   {
-   "bondName": "24广发银行二级资本债01B",
-   "bondCode": "232480040.IB",
-   "latest": "1.9800"
-  },
-  {
-   "bondName": "24恒丰银行二级资本债02",
-   "bondCode": "232400025.IB",
-   "latest": "1.9500"
+   "bondName": "26海淀国资MTN002B",
+   "bondCode": "102681157.IB",
+   "latest": "2.1350"
   },
   {
    "bondName": "26浙商银行永续债01BC",
@@ -41,49 +41,44 @@
    "latest": "1.9500"
   },
   {
-   "bondName": "23海国08",
-   "bondCode": "240172.SH",
-   "latest": "1.9400"
+   "bondName": "25海淀国资MTN002",
+   "bondCode": "102584740.IB",
+   "latest": "1.9300"
   },
   {
-   "bondName": "25海淀国资MTN001",
-   "bondCode": "102583591.IB",
+   "bondName": "26海淀国资MTN005A",
+   "bondCode": "102602173.IB",
    "latest": "1.9300"
   },
   {
    "bondName": "26江苏银行永续债01BC",
    "bondCode": "242680042.IB",
-   "latest": "1.9200"
+   "latest": "1.9100"
   },
   {
    "bondName": "24恒丰银行二级资本债01",
    "bondCode": "232480003.IB",
-   "latest": "1.8900"
-  },
-  {
-   "bondName": "22达州投资MTN001",
-   "bondCode": "102280672.IB",
-   "latest": "1.8700"
+   "latest": "1.9000"
   },
   {
    "bondName": "26中信银行永续债02BC",
    "bondCode": "242680015.IB",
-   "latest": "1.8700"
+   "latest": "1.8615"
   },
   {
    "bondName": "26中信银行永续债01BC",
    "bondCode": "242680001.IB",
-   "latest": "1.8650"
+   "latest": "1.8550"
   },
   {
    "bondName": "25广发银行二级资本债01BC",
    "bondCode": "232580056.IB",
-   "latest": "1.8150"
+   "latest": "1.8100"
   },
   {
    "bondName": "25江苏银行永续债02BC",
    "bondCode": "242580018.IB",
-   "latest": "1.8050"
+   "latest": "1.8000"
   },
   {
    "bondName": "25江苏银行永续债01BC",
