@@ -1,10 +1,13 @@
 {
- "date": "2026-12-24",
- "total": 132,
- "new_today": 0,
- "new_names": [],
- "missing_rate_count": 23,
+ "date": "2026-12-25",
+ "total": 134,
+ "new_today": 2,
+ "new_names": [
+  "26云能SCP001",
+  "26鸿飞04(取消发行)"
+ ],
+ "missing_rate_count": 25,
  "cross_failed": false,
- "forecast_sheet_count": 25,
- "forecast_summary_count": 1423
+ "forecast_sheet_count": 17,
+ "forecast_summary_count": 1438
 }
