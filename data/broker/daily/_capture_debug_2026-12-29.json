@@ -1,0 +1,133 @@
+{
+ "bjDate": "2026-12-29",
+ "hourBJ": 3,
+ "threshold": 2.4,
+ "visibleNames": 20,
+ "capturedNames": 20,
+ "estimatedTotal": null,
+ "missingNames": [],
+ "recoveredExtra": 0,
+ "captureComplete": null,
+ "captured": [
+  {
+   "bondName": "24青上02",
+   "bondCode": "253583.SH",
+   "maxVal": 8.5,
+   "pass": true
+  },
+  {
+   "bondName": "23投资02",
+   "bondCode": "148529.SZ",
+   "maxVal": 5,
+   "pass": true
+  },
+  {
+   "bondName": "21天盈01",
+   "bondCode": "152901.SH",
+   "maxVal": 4.5,
+   "pass": true
+  },
+  {
+   "bondName": "26惠农02",
+   "bondCode": "284681.SH",
+   "maxVal": 4.2,
+   "pass": true
+  },
+  {
+   "bondName": "金隅KY19",
+   "bondCode": "244756.SH",
+   "maxVal": 4,
+   "pass": true
+  },
+  {
+   "bondName": "26聚兴01",
+   "bondCode": "284752.SH",
+   "maxVal": 3.71,
+   "pass": true
+  },
+  {
+   "bondName": "22鹤壁投资MTN001",
+   "bondCode": "102281345.IB",
+   "maxVal": 3.65,
+   "pass": true
+  },
+  {
+   "bondName": "24株洲高科MTN005",
+   "bondCode": "102400747.IB",
+   "maxVal": 3.6,
+   "pass": true
+  },
+  {
+   "bondName": "26抚州文旅MTN001",
+   "bondCode": "102684928.IB",
+   "maxVal": 3.6,
+   "pass": true
+  },
+  {
+   "bondName": "26伊犁财通MTN005",
+   "bondCode": "102684672.IB",
+   "maxVal": 3.55,
+   "pass": true
+  },
+  {
+   "bondName": "25株高07",
+   "bondCode": "259016.SH",
+   "maxVal": 3.5,
+   "pass": true
+  },
+  {
+   "bondName": "24潼南02",
+   "bondCode": "254735.SH",
+   "maxVal": 3.5,
+   "pass": true
+  },
+  {
+   "bondName": "24新天投资MTN003",
+   "bondCode": "102484453.IB",
+   "maxVal": 3.5,
+   "pass": true
+  },
+  {
+   "bondName": "22中铁02",
+   "bondCode": "185618.SH",
+   "maxVal": 3.5,
+   "pass": true
+  },
+  {
+   "bondName": "24宝城投MTN003B",
+   "bondCode": "102484847.IB",
+   "maxVal": 3.48,
+   "pass": true
+  },
+  {
+   "bondName": "24万盛03",
+   "bondCode": "254343.SH",
+   "maxVal": 3.41,
+   "pass": true
+  },
+  {
+   "bondName": "24越秀集团MTN005B",
+   "bondCode": "102482802.IB",
+   "maxVal": 3.4,
+   "pass": true
+  },
+  {
+   "bondName": "26咸宁高新MTN001",
+   "bondCode": "102683925.IB",
+   "maxVal": 3.4,
+   "pass": true
+  },
+  {
+   "bondName": "20融鑫债",
+   "bondCode": "139448.SH",
+   "maxVal": 3.3,
+   "pass": true
+  },
+  {
+   "bondName": "24株循01",
+   "bondCode": "254503.SH",
+   "maxVal": 3.3,
+   "pass": true
+  }
+ ]
+}
