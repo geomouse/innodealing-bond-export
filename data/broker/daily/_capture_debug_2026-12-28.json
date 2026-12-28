@@ -1,0 +1,133 @@
+{
+ "bjDate": "2026-12-28",
+ "hourBJ": 16,
+ "threshold": 2.8,
+ "visibleNames": 20,
+ "capturedNames": 20,
+ "estimatedTotal": null,
+ "missingNames": [],
+ "recoveredExtra": 0,
+ "captureComplete": null,
+ "captured": [
+  {
+   "bondName": "24青上02",
+   "bondCode": "253583.SH",
+   "maxVal": 8.5,
+   "pass": true
+  },
+  {
+   "bondName": "26惠农02",
+   "bondCode": "284681.SH",
+   "maxVal": 4.2,
+   "pass": true
+  },
+  {
+   "bondName": "26聚兴01",
+   "bondCode": "284752.SH",
+   "maxVal": 3.71,
+   "pass": true
+  },
+  {
+   "bondName": "22鹤壁投资MTN001",
+   "bondCode": "102281345.IB",
+   "maxVal": 3.65,
+   "pass": true
+  },
+  {
+   "bondName": "26抚州文旅MTN001",
+   "bondCode": "102684928.IB",
+   "maxVal": 3.6,
+   "pass": true
+  },
+  {
+   "bondName": "26伊犁财通MTN005",
+   "bondCode": "102684672.IB",
+   "maxVal": 3.55,
+   "pass": true
+  },
+  {
+   "bondName": "24潼南02",
+   "bondCode": "254735.SH",
+   "maxVal": 3.5,
+   "pass": true
+  },
+  {
+   "bondName": "24新天投资MTN003",
+   "bondCode": "102484453.IB",
+   "maxVal": 3.5,
+   "pass": true
+  },
+  {
+   "bondName": "22中铁02",
+   "bondCode": "185618.SH",
+   "maxVal": 3.5,
+   "pass": true
+  },
+  {
+   "bondName": "24万盛03",
+   "bondCode": "254343.SH",
+   "maxVal": 3.41,
+   "pass": true
+  },
+  {
+   "bondName": "24越秀集团MTN005B",
+   "bondCode": "102482802.IB",
+   "maxVal": 3.4,
+   "pass": true
+  },
+  {
+   "bondName": "26咸宁高新MTN001",
+   "bondCode": "102683925.IB",
+   "maxVal": 3.4,
+   "pass": true
+  },
+  {
+   "bondName": "24株循01",
+   "bondCode": "254503.SH",
+   "maxVal": 3.3,
+   "pass": true
+  },
+  {
+   "bondName": "24株高07",
+   "bondCode": "256898.SH",
+   "maxVal": 3.25,
+   "pass": true
+  },
+  {
+   "bondName": "24渝南01",
+   "bondCode": "253716.SH",
+   "maxVal": 3.13,
+   "pass": true
+  },
+  {
+   "bondName": "25珞璜开发PPN001",
+   "bondCode": "032580283.IB",
+   "maxVal": 3,
+   "pass": true
+  },
+  {
+   "bondName": "24冀中能源MTN007B(科创票据)",
+   "bondCode": "102481690.IB",
+   "maxVal": 3,
+   "pass": true
+  },
+  {
+   "bondName": "24湘交02",
+   "bondCode": "255925.SH",
+   "maxVal": 3,
+   "pass": true
+  },
+  {
+   "bondName": "25鲁钢铁MTN017A",
+   "bondCode": "102501695.IB",
+   "maxVal": 3,
+   "pass": true
+  },
+  {
+   "bondName": "26澴川01",
+   "bondCode": "284085.SH",
+   "maxVal": 3,
+   "pass": true
+  }
+ ]
+}
