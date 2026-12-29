@@ -1,0 +1,133 @@
+{
+ "bjDate": "2026-12-30",
+ "hourBJ": 0,
+ "threshold": 2.4,
+ "visibleNames": 20,
+ "capturedNames": 20,
+ "estimatedTotal": null,
+ "missingNames": [],
+ "recoveredExtra": 0,
+ "captureComplete": null,
+ "captured": [
+  {
+   "bondName": "20黔西南",
+   "bondCode": "152497.SH",
+   "maxVal": 5.5,
+   "pass": true
+  },
+  {
+   "bondName": "26大足国资MTN001",
+   "bondCode": "102690160.IB",
+   "maxVal": 4.18,
+   "pass": true
+  },
+  {
+   "bondName": "24武清经开MTN002",
+   "bondCode": "102480477.IB",
+   "maxVal": 4,
+   "pass": true
+  },
+  {
+   "bondName": "23濩泽01",
+   "bondCode": "253024.SH",
+   "maxVal": 3.8,
+   "pass": true
+  },
+  {
+   "bondName": "25巴洲文旅PPN002",
+   "bondCode": "032501397.IB",
+   "maxVal": 3.65,
+   "pass": true
+  },
+  {
+   "bondName": "24自高01",
+   "bondCode": "253706.SH",
+   "maxVal": 3.5,
+   "pass": true
+  },
+  {
+   "bondName": "24株高03",
+   "bondCode": "254857.SH",
+   "maxVal": 3.5,
+   "pass": true
+  },
+  {
+   "bondName": "26华友钴业MTN007(科创债)",
+   "bondCode": "102682175.IB",
+   "maxVal": 3.5,
+   "pass": true
+  },
+  {
+   "bondName": "25合川01",
+   "bondCode": "257239.SH",
+   "maxVal": 3.48,
+   "pass": true
+  },
+  {
+   "bondName": "24洞庭05",
+   "bondCode": "256724.SH",
+   "maxVal": 3.45,
+   "pass": true
+  },
+  {
+   "bondName": "24株循02",
+   "bondCode": "254850.SH",
+   "maxVal": 3.45,
+   "pass": true
+  },
+  {
+   "bondName": "24株高07",
+   "bondCode": "256898.SH",
+   "maxVal": 3.25,
+   "pass": true
+  },
+  {
+   "bondName": "24益阳高新MTN002",
+   "bondCode": "102482779.IB",
+   "maxVal": 3.25,
+   "pass": true
+  },
+  {
+   "bondName": "24张家经投MTN001",
+   "bondCode": "102481868.IB",
+   "maxVal": 3.25,
+   "pass": true
+  },
+  {
+   "bondName": "24浦里开发MTN001",
+   "bondCode": "102480366.IB",
+   "maxVal": 3.24,
+   "pass": true
+  },
+  {
+   "bondName": "24丰开02",
+   "bondCode": "256779.SH",
+   "maxVal": 3.16,
+   "pass": true
+  },
+  {
+   "bondName": "26药城01",
+   "bondCode": "282808.SH",
+   "maxVal": 3.14,
+   "pass": true
+  },
+  {
+   "bondName": "26大足发展PPN002",
+   "bondCode": "032601532.IB",
+   "maxVal": 3.12,
+   "pass": true
+  },
+  {
+   "bondName": "26长寿开投PPN001",
+   "bondCode": "032680108.IB",
+   "maxVal": 3.11,
+   "pass": true
+  },
+  {
+   "bondName": "26大足发展PPN001",
+   "bondCode": "032680139.IB",
+   "maxVal": 3.1,
+   "pass": true
+  }
+ ]
+}
