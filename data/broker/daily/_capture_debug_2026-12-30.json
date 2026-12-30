@@ -1,7 +1,7 @@
 {
  "bjDate": "2026-12-30",
- "hourBJ": 0,
- "threshold": 2.4,
+ "hourBJ": 16,
+ "threshold": 2.8,
  "visibleNames": 20,
  "capturedNames": 20,
  "estimatedTotal": null,
@@ -10,124 +10,124 @@
  "captureComplete": null,
  "captured": [
   {
-   "bondName": "20黔西南",
-   "bondCode": "152497.SH",
-   "maxVal": 5.5,
+   "bondName": "24昆明轨道MTN004",
+   "bondCode": "102483123.IB",
+   "maxVal": 4.95,
    "pass": true
   },
   {
-   "bondName": "26大足国资MTN001",
-   "bondCode": "102690160.IB",
-   "maxVal": 4.18,
-   "pass": true
-  },
-  {
-   "bondName": "24武清经开MTN002",
-   "bondCode": "102480477.IB",
-   "maxVal": 4,
-   "pass": true
-  },
-  {
-   "bondName": "23濩泽01",
-   "bondCode": "253024.SH",
-   "maxVal": 3.8,
-   "pass": true
-  },
-  {
-   "bondName": "25巴洲文旅PPN002",
-   "bondCode": "032501397.IB",
-   "maxVal": 3.65,
-   "pass": true
-  },
-  {
-   "bondName": "24自高01",
-   "bondCode": "253706.SH",
-   "maxVal": 3.5,
-   "pass": true
-  },
-  {
-   "bondName": "24株高03",
-   "bondCode": "254857.SH",
-   "maxVal": 3.5,
-   "pass": true
-  },
-  {
-   "bondName": "26华友钴业MTN007(科创债)",
-   "bondCode": "102682175.IB",
-   "maxVal": 3.5,
-   "pass": true
-  },
-  {
-   "bondName": "25合川01",
-   "bondCode": "257239.SH",
-   "maxVal": 3.48,
-   "pass": true
-  },
-  {
-   "bondName": "24洞庭05",
-   "bondCode": "256724.SH",
-   "maxVal": 3.45,
-   "pass": true
-  },
-  {
-   "bondName": "24株循02",
-   "bondCode": "254850.SH",
-   "maxVal": 3.45,
+   "bondName": "24万盛02",
+   "bondCode": "253711.SH",
+   "maxVal": 3.77,
    "pass": true
   },
   {
    "bondName": "24株高07",
    "bondCode": "256898.SH",
+   "maxVal": 3.6,
+   "pass": true
+  },
+  {
+   "bondName": "25楚晟01",
+   "bondCode": "280950.SH",
+   "maxVal": 3.6,
+   "pass": true
+  },
+  {
+   "bondName": "24静海城投MTN003",
+   "bondCode": "102482057.IB",
+   "maxVal": 3.3,
+   "pass": true
+  },
+  {
+   "bondName": "26咸高01",
+   "bondCode": "282740.SH",
    "maxVal": 3.25,
    "pass": true
   },
   {
-   "bondName": "24益阳高新MTN002",
-   "bondCode": "102482779.IB",
-   "maxVal": 3.25,
+   "bondName": "24唐山02",
+   "bondCode": "254815.SH",
+   "maxVal": 3.2,
    "pass": true
   },
   {
-   "bondName": "24张家经投MTN001",
-   "bondCode": "102481868.IB",
-   "maxVal": 3.25,
+   "bondName": "25绿城地产MTN001",
+   "bondCode": "102501171.IB",
+   "maxVal": 3.03,
    "pass": true
   },
   {
-   "bondName": "24浦里开发MTN001",
-   "bondCode": "102480366.IB",
-   "maxVal": 3.24,
+   "bondName": "26长交03",
+   "bondCode": "284488.SH",
+   "maxVal": 3,
    "pass": true
   },
   {
-   "bondName": "24丰开02",
-   "bondCode": "256779.SH",
-   "maxVal": 3.16,
+   "bondName": "24越秀资本MTN002B",
+   "bondCode": "102482003.IB",
+   "maxVal": 2.9,
    "pass": true
   },
   {
-   "bondName": "26药城01",
-   "bondCode": "282808.SH",
-   "maxVal": 3.14,
+   "bondName": "25淮北01",
+   "bondCode": "257401.SH",
+   "maxVal": 2.88,
    "pass": true
   },
   {
-   "bondName": "26大足发展PPN002",
-   "bondCode": "032601532.IB",
-   "maxVal": 3.12,
+   "bondName": "26海国06",
+   "bondCode": "245771.SH",
+   "maxVal": 2.875,
    "pass": true
   },
   {
-   "bondName": "26长寿开投PPN001",
-   "bondCode": "032680108.IB",
-   "maxVal": 3.11,
+   "bondName": "26青城09",
+   "bondCode": "282439.SH",
+   "maxVal": 2.84,
    "pass": true
   },
   {
-   "bondName": "26大足发展PPN001",
-   "bondCode": "032680139.IB",
-   "maxVal": 3.1,
+   "bondName": "26安吉03",
+   "bondCode": "282309.SH",
+   "maxVal": 2.82,
    "pass": true
+  },
+  {
+   "bondName": "26巴西债01A(BC)",
+   "bondCode": "292680048.IB",
+   "maxVal": 2.8067,
+   "pass": true
+  },
+  {
+   "bondName": "25宜春城投PPN002",
+   "bondCode": "032580317.IB",
+   "maxVal": 2.8,
+   "pass": true
+  },
+  {
+   "bondName": "24天津银行二级资本债01",
+   "bondCode": "232480019.IB",
+   "maxVal": 2.78,
+   "pass": false
+  },
+  {
+   "bondName": "24保利发展MTN007",
+   "bondCode": "102485283.IB",
+   "maxVal": 2.75,
+   "pass": false
+  },
+  {
+   "bondName": "25鲁钢铁MTN004",
+   "bondCode": "102581352.IB",
+   "maxVal": 2.75,
+   "pass": false
+  },
+  {
+   "bondName": "25抚州03",
+   "bondCode": "257481.SH",
+   "maxVal": 2.73,
+   "pass": false
   }
  ]
 }
