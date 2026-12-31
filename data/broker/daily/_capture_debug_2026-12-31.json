@@ -1,7 +1,7 @@
 {
  "bjDate": "2026-12-31",
- "hourBJ": 0,
- "threshold": 2.4,
+ "hourBJ": 16,
+ "threshold": 2.8,
  "visibleNames": 20,
  "capturedNames": 20,
  "estimatedTotal": null,
@@ -10,124 +10,124 @@
  "captureComplete": null,
  "captured": [
   {
-   "bondName": "24昆明轨道MTN004",
-   "bondCode": "102483123.IB",
-   "maxVal": 4.95,
-   "pass": true
-  },
-  {
    "bondName": "24万盛02",
    "bondCode": "253711.SH",
-   "maxVal": 3.77,
+   "maxVal": 3.78,
    "pass": true
   },
   {
-   "bondName": "25楚晟01",
-   "bondCode": "280950.SH",
-   "maxVal": 3.6,
-   "pass": true
-  },
-  {
-   "bondName": "24鄂联投MTN010",
-   "bondCode": "102485160.IB",
-   "maxVal": 3.3,
-   "pass": true
-  },
-  {
-   "bondName": "24静海城投MTN003",
-   "bondCode": "102482057.IB",
-   "maxVal": 3.3,
+   "bondName": "25绿城地产MTN008",
+   "bondCode": "102501734.IB",
+   "maxVal": 3.68,
    "pass": true
   },
   {
    "bondName": "26咸高01",
    "bondCode": "282740.SH",
+   "maxVal": 3.35,
+   "pass": true
+  },
+  {
+   "bondName": "25柳城03",
+   "bondCode": "258067.SH",
+   "maxVal": 3.28,
+   "pass": true
+  },
+  {
+   "bondName": "25柳城01",
+   "bondCode": "257986.SH",
+   "maxVal": 3.27,
+   "pass": true
+  },
+  {
+   "bondName": "24益阳高新MTN002",
+   "bondCode": "102482779.IB",
    "maxVal": 3.25,
    "pass": true
   },
   {
-   "bondName": "26黄石城发PPN007",
-   "bondCode": "032680223.IB",
+   "bondName": "24株洲云龙MTN002",
+   "bondCode": "102482809.IB",
+   "maxVal": 3.23,
+   "pass": true
+  },
+  {
+   "bondName": "26南部新城PPN004",
+   "bondCode": "032690040.IB",
    "maxVal": 3.2,
    "pass": true
   },
   {
-   "bondName": "24唐山02",
-   "bondCode": "254815.SH",
-   "maxVal": 3.2,
+   "bondName": "24长寿03",
+   "bondCode": "254115.SH",
+   "maxVal": 3.15,
    "pass": true
   },
   {
-   "bondName": "25绿城地产MTN001",
-   "bondCode": "102501171.IB",
-   "maxVal": 3.03,
-   "pass": true
-  },
-  {
-   "bondName": "26长交03",
-   "bondCode": "284488.SH",
+   "bondName": "24鄂尔国投MTN001",
+   "bondCode": "102484738.IB",
    "maxVal": 3,
    "pass": true
   },
   {
-   "bondName": "24越秀资本MTN002B",
-   "bondCode": "102482003.IB",
+   "bondName": "25鲁钢铁MTN014",
+   "bondCode": "102501652.IB",
+   "maxVal": 3,
+   "pass": true
+  },
+  {
+   "bondName": "25济城G4",
+   "bondCode": "244410.SH",
+   "maxVal": 2.98,
+   "pass": true
+  },
+  {
+   "bondName": "26瀚宇01",
+   "bondCode": "282396.SH",
+   "maxVal": 2.92,
+   "pass": true
+  },
+  {
+   "bondName": "22长轨01",
+   "bondCode": "2280220.IB",
    "maxVal": 2.9,
    "pass": true
   },
   {
-   "bondName": "25淮北01",
-   "bondCode": "257401.SH",
-   "maxVal": 2.88,
-   "pass": true
-  },
-  {
-   "bondName": "26海国06",
-   "bondCode": "245771.SH",
-   "maxVal": 2.875,
-   "pass": true
-  },
-  {
-   "bondName": "26青城09",
-   "bondCode": "282439.SH",
-   "maxVal": 2.84,
-   "pass": true
-  },
-  {
-   "bondName": "26巴西债01A(BC)",
-   "bondCode": "292680048.IB",
-   "maxVal": 2.824,
-   "pass": true
-  },
-  {
-   "bondName": "26安吉03",
-   "bondCode": "282309.SH",
-   "maxVal": 2.82,
-   "pass": true
-  },
-  {
-   "bondName": "25宜春城投PPN002",
-   "bondCode": "032580317.IB",
-   "maxVal": 2.8,
-   "pass": true
-  },
-  {
-   "bondName": "24天津银行二级资本债01",
-   "bondCode": "232480019.IB",
+   "bondName": "25亭公04",
+   "bondCode": "280789.SH",
    "maxVal": 2.78,
-   "pass": true
+   "pass": false
   },
   {
-   "bondName": "24保利发展MTN007",
-   "bondCode": "102485283.IB",
-   "maxVal": 2.75,
-   "pass": true
+   "bondName": "25穗城02",
+   "bondCode": "133938.SZ",
+   "maxVal": 2.65,
+   "pass": false
   },
   {
-   "bondName": "25鲁钢铁MTN004",
-   "bondCode": "102581352.IB",
-   "maxVal": 2.75,
-   "pass": true
+   "bondName": "25亭湖01",
+   "bondCode": "259093.SH",
+   "maxVal": 2.64,
+   "pass": false
+  },
+  {
+   "bondName": "24豫航空港PPN005",
+   "bondCode": "032482016.IB",
+   "maxVal": 2.64,
+   "pass": false
+  },
+  {
+   "bondName": "25德达投资MTN001",
+   "bondCode": "102580980.IB",
+   "maxVal": 2.6,
+   "pass": false
+  },
+  {
+   "bondName": "25伊财02",
+   "bondCode": "258765.SH",
+   "maxVal": 2.6,
+   "pass": false
   }
  ]
 }
