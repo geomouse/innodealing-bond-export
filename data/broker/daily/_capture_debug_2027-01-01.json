@@ -1,7 +1,7 @@
 {
  "bjDate": "2027-01-01",
- "hourBJ": 0,
- "threshold": 2.4,
+ "hourBJ": 16,
+ "threshold": 2.8,
  "visibleNames": 20,
  "capturedNames": 20,
  "estimatedTotal": null,
@@ -109,25 +109,25 @@
    "bondName": "25亭公04",
    "bondCode": "280789.SH",
    "maxVal": 2.78,
-   "pass": true
+   "pass": false
   },
   {
    "bondName": "25穗城02",
    "bondCode": "133938.SZ",
    "maxVal": 2.65,
-   "pass": true
+   "pass": false
   },
   {
    "bondName": "25亭湖01",
    "bondCode": "259093.SH",
    "maxVal": 2.64,
-   "pass": true
+   "pass": false
   },
   {
    "bondName": "24豫航空港PPN005",
    "bondCode": "032482016.IB",
    "maxVal": 2.64,
-   "pass": true
+   "pass": false
   }
  ]
 }
